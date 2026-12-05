@@ -1,0 +1,465 @@
+{
+ "briefs": [
+  {
+   "outlet": "Reuters",
+   "tag": "S KOREA",
+   "text": "Yoon drone-case term cut from 30 to 23 years"
+  },
+  {
+   "outlet": "WSJ",
+   "tag": "USA",
+   "text": "Bolton jailed 6 months in classified-files case"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "tag": "GAMBIA",
+   "text": "Barrow seeks 3rd term as Gambians vote Saturday"
+  },
+  {
+   "outlet": "Reuters",
+   "tag": "INDIA",
+   "text": "Fake liquor kills 15 in Odisha"
+  },
+  {
+   "outlet": "Reuters",
+   "tag": "RUSSIA",
+   "text": "Moscow summons envoys in fake-call row"
+  },
+  {
+   "outlet": "Reuters",
+   "tag": "N KOREA",
+   "text": "Kim returns at dawn after China state visit"
+  },
+  {
+   "outlet": "JoongAng",
+   "tag": "S KOREA",
+   "text": "KOSPI plunges 5%, ending six-day rally"
+  },
+  {
+   "outlet": "Reuters",
+   "tag": "URUGUAY",
+   "text": "Mercosur split deepens as Milei takes chair"
+  },
+  {
+   "outlet": "ANSA",
+   "tag": "ITALY",
+   "text": "24-hour strike halts trains and flights"
+  },
+  {
+   "outlet": "Chess.com",
+   "tag": "CHESS",
+   "text": "Sindarov leads Gukesh 5.5–3.5 after game 9 draw"
+  }
+ ],
+ "cards": [
+  {
+   "badge": "62 KILLED",
+   "city": "Wamena",
+   "country": "Indonesia",
+   "detail": "Police count 62 killed in Wamena riots Friday",
+   "event_date_note": "Riots Friday 4 Dec; police count reported 05:43 UTC.",
+   "field": "Unrest",
+   "headline": "PAPUA RIOTS KILL 62",
+   "id": 1,
+   "kicker": "ASIA • UNREST",
+   "lat": -4.1,
+   "lon": 138.95,
+   "region": "Asia",
+   "scene": "papua",
+   "scene_number": "62",
+   "sources": [
+    "REUTERS",
+    "GUARDIAN"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "05:43",
+   "url": null,
+   "why": "Worst unrest in Papua in years as troops deploy."
+  },
+  {
+   "badge": "−6,000",
+   "city": "Washington",
+   "country": "USA",
+   "detail": "Payrolls fall 6,000 in November, BLS says",
+   "event_date_note": "BLS November payrolls released Fri 4 Dec 8:30 ET (13:30 UTC). Reuters also carried the release.",
+   "field": "Jobs",
+   "headline": "US SHEDS 6,000 JOBS",
+   "id": 2,
+   "kicker": "N AMERICA • JOBS",
+   "lat": 38.9,
+   "lon": -77.04,
+   "region": "North America",
+   "scene": "payrolls",
+   "scene_number": "−6,000",
+   "sources": [
+    "BLS"
+   ],
+   "status": "OFFICIAL",
+   "time_utc": "13:30",
+   "url": null,
+   "why": "Hiring stalls as payrolls turn negative."
+  },
+  {
+   "badge": "6%",
+   "city": "Mumbai",
+   "country": "India",
+   "detail": "RBI lifts repo rate to 6% in a surprise hike",
+   "event_date_note": "RBI policy decision Fri 4 Dec; 10:00 IST announcement (04:30 UTC). Reuters also carried it.",
+   "field": "Central bank",
+   "headline": "RBI HIKES RATE TO 6%",
+   "id": 3,
+   "kicker": "ASIA • CENTRAL BANK",
+   "lat": 19.08,
+   "lon": 72.88,
+   "region": "Asia",
+   "scene": "rbi",
+   "scene_number": "6%",
+   "sources": [
+    "RBI"
+   ],
+   "status": "OFFICIAL",
+   "time_utc": "04:30",
+   "url": null,
+   "why": "Biggest hike in years as inflation tops its ceiling."
+  },
+  {
+   "badge": "$100B",
+   "city": "Phoenix",
+   "country": "USA",
+   "detail": "TSMC adds $100B to its US chip buildout",
+   "event_date_note": "Reuters Fri 4 Dec 20:05 UTC; fifth-phase groundbreaking in Phoenix.",
+   "field": "Tech",
+   "headline": "TSMC EXPANDS US BUILDOUT",
+   "id": 4,
+   "kicker": "N AMERICA • TECH",
+   "lat": 33.45,
+   "lon": -112.07,
+   "region": "North America",
+   "scene": "tsmc",
+   "scene_number": "$100B",
+   "sources": [
+    "REUTERS",
+    "TECHCRUNCH"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "20:05",
+   "url": null,
+   "why": "Largest US chip bet yet as AI demand soars."
+  },
+  {
+   "badge": "13 KILLED",
+   "city": "Kyiv",
+   "country": "Ukraine",
+   "detail": "Day of mourning Friday for 13 killed in strikes",
+   "event_date_note": "Today-angle: mourning observed Fri 4 Dec for 13 killed in strikes on 2-3 Dec (9 on 2 Dec, 4 at the Obolon mall on 3 Dec). Prosecutor later updated the two-day toll to 14 on the morning of 4 Dec; the card uses 13, the figure the mourning was declared on. Time 07:00 UTC is the MFA post (07:01 UTC) marking the observance. VERIFY 5 Dec: Reuters Dec 4 article (opened, full text) confirms the Fri 4 Dec day of mourning and daytime attacks but prints NO 13 figure (\"dozens\"); no Al Jazeera article reporting the Kyiv 13 figure found in 6 searches (Al Jazeera cited only for the Dec 2 nationwide toll of 24); AP/Kyiv Independent also not found with the 13 figure. Demoted to REPORTED with Reuters only, per the card status rules.",
+   "field": "War",
+   "headline": "KYIV MOURNS 13 KILLED",
+   "id": 5,
+   "kicker": "EUROPE • WAR",
+   "lat": 50.45,
+   "lon": 30.52,
+   "region": "Europe",
+   "scene": "kyiv",
+   "scene_number": "13",
+   "sources": [
+    "REUTERS"
+   ],
+   "status": "REPORTED",
+   "time_utc": "07:00",
+   "url": "https://www.reuters.com/world/europe/kyiv-will-not-be-broken-by-russias-winter-assault-mayor-says-2026-12-04/",
+   "why": "Flags at half-mast after days of daytime strikes."
+  },
+  {
+   "badge": "5 KILLED",
+   "city": "Sarov",
+   "country": "Russia",
+   "detail": "Blast at Sarov nuclear centre kills 5, reported Friday",
+   "event_date_note": "Incident on the evening of 3 Dec; first reported Fri 4 Dec. Time 08:00 UTC is approximate (morning reports of 4 Dec).",
+   "field": "Nuclear",
+   "headline": "SAROV BLAST KILLS 5",
+   "id": 6,
+   "kicker": "EUROPE • NUCLEAR",
+   "lat": 54.93,
+   "lon": 43.33,
+   "region": "Europe",
+   "scene": "sarov",
+   "scene_number": "5",
+   "sources": [
+    "CNN",
+    "REUTERS"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "08:00",
+   "url": null,
+   "why": "No radiation threat, officials say, as IAEA is told."
+  },
+  {
+   "badge": "$50,586",
+   "city": "London",
+   "country": "UK",
+   "detail": "Bitcoin falls to $50,586 in Friday trading",
+   "event_date_note": "Reuters: fell to $50,586 at 5:16 AM ET (10:16 UTC), lowest since Aug 2024. Pinned to London as the global-markets centre; not counted as a UK card. CoinDesk also covered the Dec 4 selloff (06:55 EST).",
+   "field": "Markets",
+   "headline": "BITCOIN SINKS TO $50,586",
+   "id": 7,
+   "kicker": "GLOBAL • MARKETS",
+   "lat": 51.51,
+   "lon": -0.13,
+   "region": "Global",
+   "scene": "bitcoin",
+   "scene_number": "$50,586",
+   "sources": [
+    "REUTERS",
+    "COINDESK"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "10:16",
+   "url": null,
+   "why": "Quantum warning from spy chiefs rattles crypto."
+  },
+  {
+   "badge": "20,000 TENTS",
+   "city": "Gaza",
+   "country": "Palestine",
+   "detail": "Floods hit 20,000 more tents as camps declared disaster zones Friday",
+   "event_date_note": "UN News Fri 4 Dec 05:10 EST (10:10 UTC): Guterres concern expressed Thursday; 'more than 20,000 additional tents flooded or damaged' per initial local estimates. Gaza Winter Emergency Committee declared camps disaster zones on Friday 4 Dec. The Gaza media office's updated figure on Thursday was 22,500; the card uses the UN's Dec 4 figure of 20,000. Figure is attributed to local authorities via UN News.",
+   "field": "Disaster",
+   "headline": "GAZA: 20,000 TENTS FLOODED",
+   "id": 8,
+   "kicker": "MIDDLE EAST • DISASTER",
+   "lat": 31.5,
+   "lon": 34.47,
+   "region": "Middle East",
+   "scene": "gaza",
+   "scene_number": "20,000",
+   "sources": [
+    "UN NEWS",
+    "ANADOLU"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "10:10",
+   "url": null,
+   "why": "UN warns most of Gaza's people shelter in tents."
+  },
+  {
+   "badge": "2ND NIGHT",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "detail": "Saudi defences down a Houthi missile over Riyadh for a second night",
+   "event_date_note": "Second consecutive night: interception before dawn Fri 4 Dec, no damage. Al-Maliki posted on X ~01:27 UTC (Middle East Eye live blog); Petra carried it 07:45 UTC. The debris-injures-4 event was Thu 3 Dec 01:59 and is NOT merged into this card. Syrian officers' deaths are a separate Dec 3 event, not used.",
+   "field": "Conflict",
+   "headline": "RIYADH DOWNS 2ND MISSILE",
+   "id": 9,
+   "kicker": "MIDDLE EAST • CONFLICT",
+   "lat": 24.71,
+   "lon": 46.68,
+   "region": "Middle East",
+   "scene": "riyadh",
+   "scene_number": "2",
+   "sources": [
+    "PETRA",
+    "THE AZB"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "01:27",
+   "url": "https://theazb.com/saudi-coalition-intercepts-houthi-missile-targeting-riyadh-warns-of-firm-response/",
+   "why": "No damage reported as the capital's defences hold."
+  },
+  {
+   "badge": "44.9°C",
+   "city": "Morawa",
+   "country": "Australia",
+   "detail": "Morawa hits 44.9°C as heatwave grips Australia",
+   "event_date_note": "Guardian: hottest as of 5pm AEST Friday was Morawa 44.9C (5pm AEST = 07:00 UTC). Reuters covered the same heatwave (Sydney 39C forecast, fire bans); the 44.9 figure is Guardian/BoM data.",
+   "field": "Climate",
+   "headline": "HEATWAVE HITS 44.9°C",
+   "id": 10,
+   "kicker": "OCEANIA • CLIMATE",
+   "lat": -29.21,
+   "lon": 116.01,
+   "region": "Oceania",
+   "scene": "heatwave",
+   "scene_number": "44.9°",
+   "sources": [
+    "GUARDIAN",
+    "REUTERS"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "07:00",
+   "url": "https://news-barge.destructuring-bind.org/articles/2026/12/04/guardian--australia-news-2026-dec-04-australia-heatwave-temperatures-nsw-queensland-nt-wa/",
+   "why": "Fire bans spread as December records fall."
+  },
+  {
+   "badge": "1ST",
+   "city": "Amagasaki",
+   "country": "Japan",
+   "detail": "Court rules a French marriage valid, a first, made public Friday",
+   "event_date_note": "Kobe Family Court (Amagasaki branch) ruled Tue 1 Dec; made public Fri 4 Dec (lawyers announced; Justice Minister Yamashita responded 4 Dec). MBS is Mainichi Broadcasting, Osaka TV. Time 06:00 UTC is approximate.",
+   "field": "Society",
+   "headline": "JAPAN'S FIRST SAME-SEX RULING",
+   "id": 11,
+   "kicker": "ASIA • SOCIETY",
+   "lat": 34.72,
+   "lon": 135.41,
+   "region": "Asia",
+   "scene": "japan",
+   "scene_number": "1ST",
+   "sources": [
+    "REUTERS",
+    "MBS"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "06:00",
+   "url": "https://srnnews.com/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say/",
+   "why": "A precedent for the last major-economy holdout."
+  },
+  {
+   "badge": "12 PRODUCTS",
+   "city": "Melbourne",
+   "country": "Australia",
+   "detail": "Court finds Woolworths misled shoppers on 12 products",
+   "event_date_note": "Federal Court ruling Fri 4 Dec, Melbourne. Judgment handed down Friday morning; earliest timestamped report 00:52 UTC (retailbiz). ABC News also covered the ruling.",
+   "field": "Consumer",
+   "headline": "WOOLWORTHS' 12 FAKE DEALS",
+   "id": 12,
+   "kicker": "OCEANIA • CONSUMER",
+   "lat": -37.81,
+   "lon": 144.96,
+   "region": "Oceania",
+   "scene": "woolworths",
+   "scene_number": "12",
+   "sources": [
+    "REUTERS",
+    "ABC"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "00:52",
+   "url": null,
+   "why": "ACCC 'Prices Dropped' case ends in a landmark ruling."
+  },
+  {
+   "badge": "3 CONVICTED",
+   "city": "Hong Kong",
+   "country": "China",
+   "detail": "Jury convicts ex-husband and two in-laws of murder",
+   "event_date_note": "Hong Kong High Court jury verdicts Fri 4 Dec, delivered shortly before noon HKT (04:00 UTC); life sentences imposed immediately. AP and The Times both covered the verdicts.",
+   "field": "Justice",
+   "headline": "ABBY CHOI KILLERS GET LIFE",
+   "id": 13,
+   "kicker": "ASIA • JUSTICE",
+   "lat": 22.32,
+   "lon": 114.17,
+   "region": "Asia",
+   "scene": "court",
+   "scene_number": "3",
+   "sources": [
+    "AP",
+    "THE TIMES"
+   ],
+   "status": "CONFIRMED",
+   "time_utc": "04:00",
+   "url": null,
+   "why": "Life terms close a case that shocked Hong Kong."
+  }
+ ],
+ "coverages": [
+  "Asia",
+  "North America",
+  "Europe",
+  "Middle East",
+  "Oceania",
+  "Africa",
+  "Latin America",
+  "Global"
+ ],
+ "date": "Friday 4 December 2026",
+ "deck": "Papua riots kill 62 · US sheds 6,000 jobs · RBI hikes to 6% · TSMC pledges $100B · Kyiv mourns 13",
+ "map_locations": [
+  "Wamena, Indonesia",
+  "Washington, USA",
+  "Mumbai, India",
+  "Phoenix, USA",
+  "Kyiv, Ukraine",
+  "Sarov, Russia",
+  "Global markets",
+  "Gaza, Palestine",
+  "Riyadh, Saudi Arabia",
+  "Morawa, Australia",
+  "Amagasaki, Japan",
+  "Melbourne, Australia",
+  "Hong Kong, China"
+ ],
+ "not_4_dec": [
+  "Nepal floods 5,366",
+  "Nvidia grilled by Senate",
+  "Gonzalez lands in Caracas",
+  "El Niño record (WMO, Dec 3)"
+ ],
+ "region_tally": [
+  [
+   "ASIA",
+   8
+  ],
+  [
+   "N AMERICA",
+   3
+  ],
+  [
+   "EUROPE",
+   4
+  ],
+  [
+   "MIDDLE EAST",
+   2
+  ],
+  [
+   "OCEANIA",
+   2
+  ],
+  [
+   "AFRICA",
+   1
+  ],
+  [
+   "LATIN AMERICA",
+   1
+  ],
+  [
+   "GLOBAL",
+   2
+  ]
+ ],
+ "strip": [
+  {
+   "caption": "KILLED IN PAPUA",
+   "card": 1,
+   "number": "62"
+  },
+  {
+   "caption": "US JOBS LOST",
+   "card": 2,
+   "number": "−6,000"
+  },
+  {
+   "caption": "TSMC US PLEDGE",
+   "card": 4,
+   "number": "$100B"
+  },
+  {
+   "caption": "KILLED, KYIV MOURNS",
+   "card": 5,
+   "number": "13"
+  },
+  {
+   "caption": "MORAWA HEAT",
+   "card": 10,
+   "number": "44.9°C"
+  },
+  {
+   "caption": "TENTS FLOODED",
+   "card": 8,
+   "number": "20,000"
+  }
+ ],
+ "total_stories": 23
+}
